@@ -4,16 +4,9 @@
 
 ---
 
-## 🖥️ Live Preview
+## 🖥️ Live Demo
 
-Open `index.html` directly in any modern browser, or serve it locally:
 
-```bash
-# Using Python (built-in)
-python -m http.server 8080
-
-# Using Node.js live-server
-npx live-server
 ```
 
 ---
